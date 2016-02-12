@@ -1,0 +1,1 @@
+_ _“What is the difference between an obstacle and an opportunity?  Our attitude toward it.  Every opportunity has a difficulty, and every difficulty has an opportunity.”  ―J. Sidlow Baxter__
